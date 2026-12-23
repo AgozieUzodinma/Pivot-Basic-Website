@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en-NG">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pivot | Invoicing and cash flow for small businesses (demo)</title>
+  <meta name="description" content="Demo website for Pivot, a fictional Nigerian startup that helps small businesses send invoices, follow up on payments and see their cash flow.">
+  <meta name="theme-color" content="#0b0b10">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Pivot (demo concept)">
+  <meta property="og:locale" content="en_NG">
+  <meta property="og:title" content="Pivot | Invoicing and cash flow for small businesses (demo)">
+  <meta property="og:description" content="Demo website for Pivot, a fictional Nigerian startup that helps small businesses send invoices, follow up on payments and see their cash flow.">
+  <meta property="og:image" content="og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="top">
+  <p class="demo">Demo concept by Em &amp; A Studios — not a live product</p>
+  <header class="bar">
+    <div class="wrap">
+      <a class="logo" href="index.html" aria-label="Pivot home">Pivot</a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="features.html">Features</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a class="btn btn-main" href="index.html#waitlist">Join the waitlist</a>
+      </nav>
+    </div>
+  </header>
+</div>
+
+<main id="main">
+<section class="hero night">
+  <div class="wrap">
+    <div class="hero-copy">
+      <p class="kicker">Invoicing for small businesses</p>
+      <h1>Invoices, sorted before your coffee gets cold.</h1>
+      <p class="lead">Send professional invoices, get paid faster and see your cash flow at a glance.</p>
+      <div class="actions">
+        <a class="btn btn-main" href="#waitlist">Join the waitlist</a>
+        <a class="btn btn-line" href="features.html">Learn more</a>
+      </div>
+    </div>
+    <div class="cards">
+      <a class="card" href="features.html#invoices">
+        <div class="scene" aria-hidden="true"><div class="mini"><b>Invoice 0042</b>Bright Events Ltd<span>Deposit <em class="num" style="font-style:normal">₦80,000</em></span><span>Balance <em class="num" style="font-style:normal">₦120,000</em></span></div></div>
+        <h2>Smart invoices</h2>
+        <p>Deposits and balances worked out for you.</p>
+        <p class="go">Find out more</p>
+      </a>
+      <a class="card" href="features.html#reminders">
+        <div class="scene" aria-hidden="true"><div class="bubble">Hello Bright Events, your balance of ₦120,000 is due tomorrow.<small>Reminder, 15 March</small></div></div>
+        <h2>Payment reminders</h2>
+        <p>A polite nudge, so you don’t have to chase.</p>
+        <p class="go">Find out more</p>
+      </a>
+      <a class="card" href="features.html#cash-flow">
+        <div class="scene" aria-hidden="true"><div class="minibars"><i style="height:95%"></i><i style="height:64%"></i><i class="low" style="height:12%"></i><i style="height:65%"></i><i style="height:79%"></i><i style="height:100%"></i></div></div>
+        <h2>Cash-flow view</h2>
+        <p>Spot the tight week while you can still plan.</p>
+        <p class="go">Find out more</p>
+      </a>
+    </div>
+    <p class="note">Names and figures shown are samples.</p>
+  </div>
+</section>
+
+<section class="band blue">
+  <div class="wrap follow">
+    <div>
+      <h2>Follow one invoice from sent to settled</h2>
+      <p class="lead">A caterer bills an events company for ₦200,000, with ₦80,000 paid up front. Pick a day to see where the money stands.</p>
+      <div class="steps" role="group" aria-label="Invoice timeline">
+        <button type="button" data-step="sent" aria-pressed="true"><b>2 March</b><span>The invoice goes out with the deposit already taken off.</span></button>
+        <button type="button" data-step="late" aria-pressed="false"><b>18 March</b><span>Two days late. Pivot sends the reminder, not Tola.</span></button>
+        <button type="button" data-step="part" aria-pressed="false"><b>19 March</b><span>₦70,000 lands. The balance updates itself.</span></button>
+        <button type="button" data-step="paid" aria-pressed="false"><b>23 March</b><span>The rest arrives and the invoice closes.</span></button>
+      </div>
+    </div>
+    <div class="paper">
+      <div aria-live="polite"><span class="stamp" data-s="sent">Sent</span></div>
+      <div class="sheet inv">
+          <div class="inv-head">
+            <div><strong>Tola’s Kitchen</strong><p class="inv-meta">To Bright Events Ltd</p></div>
+            <div><strong>Invoice 0042</strong><p class="inv-meta">Issued 2 March</p></div>
+          </div>
+          <table>
+            <caption class="sr">Sample invoice</caption>
+            <tbody>
+              <tr><th scope="row">12 trays of small chops</th><td class="num">₦102,000</td></tr>
+              <tr><th scope="row">3 coolers of jollof rice</th><td class="num">₦84,000</td></tr>
+              <tr><th scope="row">Delivery to Ikeja</th><td class="num">₦14,000</td></tr>
+            </tbody>
+            <tfoot>
+              <tr><th scope="row">Paid so far</th><td class="num" id="inv-paid">₦80,000</td></tr>
+              <tr><th scope="row" id="inv-label">Balance due 16 March</th><td class="num" id="inv-due">₦120,000</td></tr>
+            </tfoot>
+          </table>
+        </div>
+      <p class="note">Sample invoice. Both businesses are made up.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band white">
+  <div class="wrap swap">
+    <h2>Less chasing, more of the work you’re paid for</h2>
+    <dl>
+      <div><dt>Typing account details into every chat</dt><dd>One invoice with everything the customer needs to pay</dd></div>
+      <div><dt>Scrolling back to find who paid a deposit</dt><dd>Part payments recorded against the right job</dd></div>
+      <div><dt>Feeling awkward about asking again</dt><dd>Reminders written in advance, in your own tone</dd></div>
+      <div><dt>Finding out on rent day that money is short</dt><dd>A six-week view of what is coming in and going out</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="band pink">
+  <div class="wrap cash">
+    <div>
+      <h2>See the tight week before it arrives</h2>
+      <p class="lead">Here, rent and restocking fall in week 3, before two big invoices are due. With notice, you can move the restock or ask for a deposit.</p>
+      <a class="more" href="features.html#cash-flow">See how cash flow works</a>
+    </div>
+    <figure>
+      <figcaption class="cap">Money left at the end of each week</figcaption>
+      <ol class="bars">
+        <li><b class="num"><span class="sr">Week 1: </span>₦370k</b><i style="--v:94.9"></i></li>
+        <li><b class="num"><span class="sr">Week 2: </span>₦250k</b><i style="--v:64.1"></i></li>
+        <li class="low"><b class="num"><span class="sr">Week 3: </span>₦45k</b><i style="--v:11.5"></i></li>
+        <li><b class="num"><span class="sr">Week 4: </span>₦255k</b><i style="--v:65.4"></i></li>
+        <li><b class="num"><span class="sr">Week 5: </span>₦310k</b><i style="--v:79.5"></i></li>
+        <li><b class="num"><span class="sr">Week 6: </span>₦390k</b><i style="--v:100.0"></i></li>
+      </ol>
+      <ol class="weeks" aria-hidden="true"><li>Week 1</li><li>Week 2</li><li>Week 3</li><li>Week 4</li><li>Week 5</li><li>Week 6</li></ol>
+      <p class="note">Sample figures, in thousands of naira.</p>
+    </figure>
+  </div>
+</section>
+
+<section class="band yellow">
+  <div class="wrap who">
+    <div>
+      <h2>For people who are better at the work than the paperwork</h2>
+      <p class="lead">You know your customers by name and your prices by heart. Pivot is an idea for keeping the rest straight.</p>
+      <ul class="points">
+        <li><h3>Traders and shop owners</h3><p>Know which regular customers are still to settle up.</p></li>
+        <li><h3>Tailors, caterers and makers</h3><p>Take a deposit, then see exactly what’s left to collect.</p></li>
+        <li><h3>Freelancers and event planners</h3><p>Send the bill the day the job ends, while it’s fresh.</p></li>
+      </ul>
+    </div>
+    <div>
+      <div class="photos">
+        <img src="images/trader-headwrap.jpg" width="800" height="950" loading="lazy" alt="A woman in a patterned headwrap laughing at her shop">
+        <img src="images/fruit-seller.jpg" width="800" height="1200" loading="lazy" alt="A young woman in a white hijab smiling as she arranges fruit on her market stall">
+      </div>
+      <p class="note">Stock photos from Pexels. The people shown have no link to Pivot.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band night" id="waitlist">
+  <div class="wrap join">
+    <div>
+      <h2>Join the waitlist</h2>
+      <p class="lead">This is where a startup would collect early sign-ups before launch. Try the form: it checks your entries but sends nothing.</p>
+    </div>
+    <div class="sheet">
+      <form data-demo>
+        <div><label for="wl-name">Your name</label><input id="wl-name" name="name" autocomplete="name" required></div>
+        <div><label for="wl-email">Email address</label><input id="wl-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required></div>
+        <div><label for="wl-type">What do you do?</label>
+          <select id="wl-type" name="type"><option>Food and catering</option><option>Fashion and tailoring</option><option>Events</option><option>Freelance or creative work</option><option>Shop or retail</option><option>Something else</option></select></div>
+        <button class="btn btn-main" type="submit">Join the waitlist</button>
+        <p class="done" role="status"></p>
+        <p class="note">Demo form. Your details stay on this page.</p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot night">
+  <div class="wrap">
+    <div class="row">
+      <a class="logo" href="index.html" aria-label="Pivot home">Pivot</a>
+      <nav aria-label="Footer">
+        <a href="features.html">Features</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html#whatsapp">WhatsApp (placeholder)</a>
+      </nav>
+    </div>
+    <p class="fine">Demo concept by Em &amp; A Studios. Pivot is a fictional company, not a client, and its service does not exist. All names, prices, figures and contact details are samples.</p>
+  </div>
+</footer>
+</body>
+</html>
